@@ -1,5 +1,9 @@
-Welcome to the String-Session wiki!
+<b>Welcome to the String-Session wiki!</b>
 
-This is a String Session Generator Script Which Is Accessible By Using environment (eg. Termux). It Quite Fast So Use It. Useful To Heroku User In Making Userbots.
 
-Made With ❤️ By Heiman...
+<b>This is a String Session Generator Script Which Is Accessible By Using environment (eg. Termux). It Quite Fast So Use It. Useful To Heroku User In Making Userbot.</b>
+
+<b>I Have Provided Telethon And Pyrogram Ways Of Generating String Session</b>
+
+
+<b>Made With ❤️ By Heiman...</b>
