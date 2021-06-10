@@ -7,3 +7,8 @@
 
 
 <b>Made With ❤️ By Heiman...</b>
+
+
+- [How To Get API](https://github.com/HeimanPictures/String-Session/wiki/APIs#telegram-apis)
+- []()
+- [LICENSE]()
