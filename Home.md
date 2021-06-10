@@ -10,5 +10,11 @@
 
 
 - [How To Get API](https://github.com/HeimanPictures/String-Session/wiki/APIs#telegram-apis)
-- []()
+
+- [Installation](https://github.com/HeimanPictures/String-Session/wiki/Installation#installation-to-get-string-session)
+
+-- [Pyrogram String](https://github.com/HeimanPictures/String-Session/wiki/Installation#pyrogram-session)
+
+-- [Telethon String](https://github.com/HeimanPictures/String-Session/wiki/Installation#telethon)
+
 - [LICENSE]()
